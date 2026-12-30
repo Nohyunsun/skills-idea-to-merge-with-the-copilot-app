@@ -1,12 +1,3 @@
----
-import {
-  createBookmarkSlug,
-  formatBookmark,
-  normalizeUrl,
-  parseBookmarks,
-  type Bookmark,
-} from '../lib/bookmarks';
----
 <section class="bookmark-app" aria-labelledby="bookmarks-title">
   <div class="intro">
     <p class="eyebrow">YOUR LINKS, CLOSE AT HAND</p>
@@ -45,6 +36,14 @@ import {
 </section>
 
 <script>
+  import {
+    createBookmarkSlug,
+    formatBookmark,
+    normalizeUrl,
+    parseBookmarks,
+    type Bookmark,
+  } from '../lib/bookmarks';
+
   const STORAGE_KEY = 'mona-bookmarks';
 
   const form = document.querySelector<HTMLFormElement>('#add-bookmark')!;
